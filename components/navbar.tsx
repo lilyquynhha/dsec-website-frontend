@@ -18,7 +18,7 @@ const Navbar = () => {
 				<div className="bg-linear-to-b from-background to-card border-2 border-border rounded-full px-4 py-3">
 					<ul className="flex">
 						<li>
-							<a href="/home" className="nav-link">
+							<a href="/" className="nav-link">
 								Home
 							</a>
 						</li>
